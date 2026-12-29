@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RJC Tones Pro privacy policy</title>
+<meta name="claude:search" content="Privacy policy for RJC Tones Pro, a paid guitar and bass effects app for Android. It explains how purchases work, what the optional Community and TONE3000 features send and store, why each permission is used, and how crash reports are shared. A plain, readable policy page with a light and dark theme.">
+<style>
+  :root { color-scheme: light dark; --bg: light-dark(#FAFAF8, #14161B); --ink: light-dark(#1B1D22, #EDEBE6); --dim: light-dark(#5B5F68, #A3A7B0); --link: light-dark(#8A5A00, #FFB000); --line: light-dark(#E4E2DC, #2A2D35); }
+  :root[data-theme=light] { color-scheme: light; } :root[data-theme=dark] { color-scheme: dark; }
+  * { box-sizing: border-box; min-width: 0; }
+  body { margin: 0; font: 17px/1.6 -apple-system, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif; background: var(--bg); color: var(--ink); overflow-x: clip; }
+  main { max-width: 720px; margin: 0 auto; padding: 48px 20px 64px; }
+  h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 4px; }
+  .updated { color: var(--dim); margin: 0 0 32px; }
+  h2 { font-size: 1.15rem; margin: 32px 0 8px; }
+  ul { padding-left: 1.2em; } li { margin: 6px 0; }
+  a { color: var(--link); overflow-wrap: anywhere; }
+  .summary { border: 1px solid var(--line); border-radius: 12px; padding: 4px 20px; margin: 0 0 8px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>RJC Tones Pro privacy policy</h1>
+  <p class="updated">Last updated: 29 December 2026 · applies to RJC Tones Pro for Android version 2.0.0 and later</p>
+
+  <p>RJC Tones Pro is a paid guitar and bass effects app. All sound processing happens on your phone, and your audio never leaves it.</p>
+
+  <div class="summary">
+    <p><strong>In short:</strong> if you only play, the app collects nothing about you. Two optional features go online: <strong>Community presets</strong> (stores the display name and presets you share) and <strong>TONE3000</strong> (signs you in to your TONE3000 account). RJC Tones Pro is a paid app, bought through Google Play. It has no ads, analytics or tracking.</p>
+  </div>
+
+  <h2>What the app collects</h2>
+  <p>The app itself has no analytics, advertising or tracking, and it doesn't collect your audio, contacts or location. Its only use of a device identifier is the scrambled Community device code described below. It goes online only for the optional features below, and only when you use them.</p>
+
+  <h2>Buying the app</h2>
+  <p>Payment is handled by Google Play under Google's privacy policy. The developer never receives your card or bank details. Google gives the developer order information, such as the order number, date, price and country, which is used only for sales records, refunds and support.</p>
+
+  <h2>Community presets (optional)</h2>
+  <p>Browsing and downloading Community presets needs no account and sends nothing about you. The first time you share, like or report a preset, the app creates an anonymous Community account for this phone, with no email or password. The Community is stored on Supabase (supabase.com), a database hosting service that the developer uses for it. These are the things it stores:</p>
+  <ul>
+    <li><strong>A random account ID</strong>, and the display name you choose. Your display name is shown next to the presets you share.</li>
+    <li><strong>A device code:</strong> a one-way scrambled code (a salted SHA-256 hash) made from your phone's own ID. It allows one Community account per device, and lets a reinstalled app keep its presets. The device's real ID never leaves it and can't be worked out from the code, and nobody can look the code up.</li>
+    <li><strong>The presets you share:</strong> the preset file, its name and notes, the pedals it uses, and the time you shared it. Shared presets are public: everyone using the Community, including in RJC Tones for Windows and Mac, can see and download them.</li>
+    <li><strong>The NAM captures and IRs in those presets:</strong> each file is stored once (in a compressed form that sounds the same) and named by a fingerprint of its contents, so presets that use the same file share it. These files are public too. Models you got from TONE3000 are not uploaded: the preset only names the TONE3000 model, and other players download it from TONE3000 themselves.</li>
+    <li><strong>Your likes and reports</strong>, and how many times each preset was downloaded.</li>
+  </ul>
+  <p>A sign-in token for the anonymous account is kept on your device so it stays the same account. The developer can see what is stored on the Community server, and uses it only to run the Community, for example to hide or remove presets that break the rules. To have your shared presets, likes or display name deleted, email the address below with your display name.</p>
+
+  <h2>TONE3000 (optional)</h2>
+  <p>If you browse TONE3000 from an amp block, the app opens TONE3000's own sign-in and tone picker (tone3000.com). You sign in there with your TONE3000 account; the app never sees your TONE3000 password. TONE3000 then gives the app a sign-in token, which is stored only on your device (it is not backed up) so you don't have to sign in every time. The app uses it only to fetch the tone you picked, list its model files and download the one you choose, and to download the TONE3000 models that a Community preset you get links to (the app asks you to sign in to TONE3000 for that first). It sends TONE3000 nothing about your playing, presets or device apart from what any web request includes. You can sign out at any time with "Sign out of TONE3000", which deletes the token. TONE3000's privacy policy applies to your TONE3000 account.</p>
+
+  <h2>Permissions and why they are used</h2>
+  <ul>
+    <li><strong>Microphone / audio input:</strong> to receive your instrument's signal from your audio interface (a USB interface, or a headphone-jack interface such as iRig) and process it in real time. Audio is not stored unless you record a loop, a recording or a video yourself.</li>
+    <li><strong>Camera:</strong> only while you use video recording. Videos are saved to your phone's gallery or the app's own folder.</li>
+    <li><strong>Bluetooth (scan and connect):</strong> only to find, pair and stay connected to Bluetooth MIDI foot controllers. The app remembers the controller you connected (its name and Bluetooth address, stored on your phone only) so it can reconnect. Scanning is marked "never for location" and the app does not determine your location. On Android 11 and older, Android requires the location permission for any Bluetooth scan; the app uses it for that scan only.</li>
+    <li><strong>USB:</strong> to talk to your USB audio interface or MIDI controller.</li>
+    <li><strong>Notifications / foreground service / wake lock:</strong> to keep audio running with the screen off and to show that it is running. While audio runs, the app asks Android for steady performance; this ends when you leave the app.</li>
+    <li><strong>Modify audio settings:</strong> to route sound to your interface or headphones.</li>
+    <li><strong>Internet:</strong> only for Community presets and TONE3000, as described above.</li>
+  </ul>
+
+  <h2>Files you create</h2>
+  <p>Presets, settings, MIDI assignments, imported NAM models and impulse responses, jam tracks you open, loops, recordings and videos stay on your device. They leave it only if you share them yourself, for example with "Send this preset to a friend", by exporting them, or by sharing a preset to the Community. Files you import are opened through your device's file picker, so the app sees only the files you choose.</p>
+
+  <h2>Links</h2>
+  <p>The app may show a link to the developer's website or a tip page (Buy Me a Coffee). Tapping one opens your web browser; that site's own privacy policy applies there. The app sends nothing to these sites.</p>
+
+  <h2>Crash and diagnostic reports</h2>
+  <p>These are saved on your device. They contain the device model, operating system version, app version, the connected interface's name and the app's recent events. They are sent only if you tap Share and choose where to send them.</p>
+
+  <h2>Sharing with others</h2>
+  <p>The developer does not sell or share your data. The developer holds only what the Community stores (on Supabase, which processes it on the developer's behalf), the Google Play order information described above, and any emails you send. When you use TONE3000, you deal with TONE3000 directly under its own policy.</p>
+
+  <h2>Children</h2>
+  <p>RJC Tones Pro is not directed at children under 13. Community display names and shared presets are public, so children should not share personal information in them. If you believe a child has shared personal information in the Community, email the address below and it will be removed.</p>
+
+  <h2>Changes</h2>
+  <p>If this policy changes, the new version will be posted on this page with a new date.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about this policy, or requests to delete your data: <a href="mailto:rundownrig@gmail.com">rundownrig@gmail.com</a> (rundownrig@gmail.com)</p>
+</main>
+</body>
+</html>
